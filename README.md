@@ -18,6 +18,17 @@ The **Order Domain** microservice for the `microservice` system. It manages orde
 
 ---
 
+## Spring Initializr Setup
+
+Here is the Spring Initializr configuration used to bootstrap the Order Service:
+
+![Spring Initializr Setup](./images/Spring%20Initializr.png)
+
+> [!NOTE]
+> `Eureka Discovery Client` was manually added to the codebase post-initialization to connect this domain service to the registry.
+
+---
+
 ## Dependencies
 
 ```groovy
@@ -25,9 +36,16 @@ dependencies {
     implementation 'org.springframework.boot:spring-boot-starter-webmvc'
     implementation 'org.springframework.boot:spring-boot-starter-data-jpa'
     implementation 'org.springframework.boot:spring-boot-h2console'
+    implementation 'org.springframework.cloud:spring-cloud-starter-netflix-eureka-client'
     runtimeOnly 'com.h2database:h2'
     compileOnly 'org.projectlombok:lombok'
     annotationProcessor 'org.projectlombok:lombok'
+}
+
+dependencyManagement {
+    imports {
+        mavenBom "org.springframework.cloud:spring-cloud-dependencies:2025.1.1"
+    }
 }
 ```
 
