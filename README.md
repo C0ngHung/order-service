@@ -34,6 +34,7 @@ Here is the Spring Initializr configuration used to bootstrap the Order Service:
 ```groovy
 dependencies {
     implementation 'org.springframework.boot:spring-boot-starter-webmvc'
+    implementation 'org.springframework.boot:spring-boot-starter-actuator'
     implementation 'org.springframework.boot:spring-boot-starter-data-jpa'
     implementation 'org.springframework.boot:spring-boot-h2console'
     implementation 'org.springframework.cloud:spring-cloud-starter-netflix-eureka-client'
