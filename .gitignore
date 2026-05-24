@@ -1,0 +1,22 @@
+# Gradle build outputs
+.gradle/
+build/
+
+# IDE settings
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# OS temporary files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# AI Agent & local documentation (keep local)
+.agents/
+memory-bank/
