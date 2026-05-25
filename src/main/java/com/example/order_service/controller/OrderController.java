@@ -24,10 +24,10 @@ public class OrderController {
 
     private final UserClient client;
 
-    @GetMapping("/{oderId}")
-    public OrderResponseDto getOrderById(@PathVariable Long oderId) {
+    @GetMapping("/{orderId}")
+    public OrderResponseDto getOrderById(@PathVariable Long orderId) {
 
-        Order order = repo.findById(oderId).orElseThrow();
+        Order order = repo.findById(orderId).orElseThrow();
 
         UserResponseDto user = client.getUserById(order.getUserId());
 
